@@ -1,25 +1,37 @@
 
 1) Clone the openxt fork.  
+
     git clone https://github.com/aikidokatech/openxt.git  
 2) Checkout the modern-oe branch before doing any other setup.  
+
     git checkout modern-oe  
 3) Copy example-config to .config  
+
     cp example-config .config  
 4) Run the oe setup step  
+
     ./do_build.sh -s setupoe  
 5) Change to the xenclient-oe repo root  
+
     cd build/repos/xenclient-oe  
 6) Checkout the daisy-wip2 branch  
+
     git checkout daisy-wip2  
 7) Go back to the build directory  
+
     cd ../..  
 8) Patch gcc-cross-init to avoid a potential patching failure.  (Race condition?)  
+
     DISTRO="openxt" MACHINE="xenclient-dom0" ./bb -c patch gcc-cross-initial  
 9) Build the initramfs image  
+
     DISTRO="openxt" MACHINE="xenclient-dom0" ./bb xenclient-initramfs-image  
 10) Build the stubdomain initramfs image (GHC native libraries may fail but I think I fixed that)  
+
     DISTRO="openxt" MACHINE="xenclient-stubdomain" ./bb xenclient-stubdomain-initramfs-image
 11) Build the dom0 image (will fail in rootfs finding initscripts-functions)  
+
     DISTRO="openxt" MACHINE="xenclient-dom0" ./bb xenclient-dom0-image  
 12) Build the ndvm image (xenclient-nws will fail finding libpthread)  
+
     DISTRO="openxt" MACHINE="xenclient-ndvm" ./bb xenclient-ndvm-image  
