@@ -23,15 +23,24 @@
 8) Patch gcc-cross-init to avoid a potential patching failure.  (Race condition?)  
 
     DISTRO="openxt" MACHINE="xenclient-dom0" ./bb -c patch gcc-cross-initial  
-9) Build the initramfs image  
+9) Go back to the openxt directory.  
+
+    cd ..  
+10) Build the images.  
+
+    ./do_build.sh
+
+Individual images and recipes can be built/cleaned from the openxt/build directory.  Examples below.
+
+* Build the initramfs image  
 
     DISTRO="openxt" MACHINE="xenclient-dom0" ./bb xenclient-initramfs-image  
-10) Build the stubdomain initramfs image (GHC native libraries may fail but I think I fixed that)  
+* Build the stubdomain initramfs image (GHC native libraries may fail but I think I fixed that)  
 
     DISTRO="openxt" MACHINE="xenclient-stubdomain" ./bb xenclient-stubdomain-initramfs-image
 11) Build the dom0 image (will fail in rootfs finding initscripts-functions)  
 
     DISTRO="openxt" MACHINE="xenclient-dom0" ./bb xenclient-dom0-image  
-12) Build the ndvm image (xenclient-nws will fail finding libpthread)  
+* Build the ndvm image (xenclient-nws will fail finding libpthread)  
 
     DISTRO="openxt" MACHINE="xenclient-ndvm" ./bb xenclient-ndvm-image  
