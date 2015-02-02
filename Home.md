@@ -33,14 +33,14 @@
 Individual images and recipes can be built/cleaned from the openxt/build directory.  Examples below.
 
 * Build the initramfs image  
-
+  
     DISTRO="openxt" MACHINE="xenclient-dom0" ./bb xenclient-initramfs-image  
 * Build the stubdomain initramfs image (GHC native libraries may fail but I think I fixed that)  
-
+  
     DISTRO="openxt" MACHINE="xenclient-stubdomain" ./bb xenclient-stubdomain-initramfs-image
 11) Build the dom0 image (will fail in rootfs finding initscripts-functions)  
-
+  
     DISTRO="openxt" MACHINE="xenclient-dom0" ./bb xenclient-dom0-image  
 * Build the ndvm image (xenclient-nws will fail finding libpthread)  
-
+  
     DISTRO="openxt" MACHINE="xenclient-ndvm" ./bb xenclient-ndvm-image  
