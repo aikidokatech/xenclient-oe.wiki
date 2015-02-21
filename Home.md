@@ -1,3 +1,4 @@
+Make sure to also check out the build notes.  
 
 1) Clone the openxt fork.  
 
