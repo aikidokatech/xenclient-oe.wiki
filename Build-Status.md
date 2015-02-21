@@ -7,7 +7,7 @@
 * xenclient-uivm-image: build succeeds
 * xenclient-installer-image: build succeeds
 * xenclient-installer-part2-image: build succeeds
-  
+
 * ISO builds: yes
 * Installer works: yes
 * Install boots: yes
@@ -23,7 +23,7 @@
 * xenclient-uivm-image: not yet tested
 * xenclient-installer-image: not yet tested
 * xenclient-installer-part2-image: not yet tested
-  
+
 * ISO builds: not yet tested
 * Installer works: not yet tested
 * Install boots: not yet tested
@@ -39,7 +39,7 @@
 * xenclient-uivm-image: not yet tested
 * xenclient-installer-image: not yet tested
 * xenclient-installer-part2-image: not yet tested
-  
+
 * ISO builds: not yet tested
 * Installer works: not yet tested
 * Install boots: not yet tested
