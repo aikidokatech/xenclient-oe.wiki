@@ -21,13 +21,15 @@ Make sure to also check out the build notes.
 7) Go back to the build directory  
 
     cd ../..  
-8) Patch gcc-cross-init to avoid a potential patching failure.  (Race condition?)  
+8) Make sure INHIBIT_PACKAGE_STRIP is commented out in build/conf/local.conf.  
+
+9) Patch gcc-cross-init to avoid a potential patching failure.  (Race condition?)  
 
     DISTRO="openxt" MACHINE="xenclient-dom0" ./bb -c patch gcc-cross-initial  
-9) Go back to the openxt directory.  
+10) Go back to the openxt directory.  
 
     cd ..  
-10) Build the images.  
+11) Build the images.  
 
     ./do_build.sh
 
