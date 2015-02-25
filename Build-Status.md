@@ -11,7 +11,7 @@
 * Installer works: yes
 * Install boots: yes
 * LAN works: yes
-* uivm appears: yes (Network button non-functional)
+* uivm appears: yes (nm-applet drop down seem unable to find its icons)
 
 ###daisy branch
 * xenclient-initramfs-image: build succeeds
@@ -23,10 +23,10 @@
 * xenclient-installer-image: build succeeds
 * xenclient-installer-part2-image: build succeeds
 * ISO builds: yes
-* Installer works: yes (dialog display is wonky)
+* Installer works: yes (dialog's display is odd and the first screen's text is missing)
 * Install boots: yes
 * LAN works: yes
-* uivm appears: yes (Network button non-functional)
+* uivm appears: yes (nm-applet drop down seem unable to find its icons)
 
 ###dizzy branch
 * xenclient-initramfs-image: build succeeds
