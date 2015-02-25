@@ -15,7 +15,7 @@ Make sure to also check out the build notes.
 5) Change to the xenclient-oe repo root  
 
     cd build/repos/xenclient-oe  
-6) Checkout the daisy-wip2 branch  
+6) Checkout the daisy-wip2 branch.  Alternatively you can check out the "daisy" branch where I am working to follow as much of upstream OE as I can.  
 
     git checkout daisy-wip2  
 7) Go back to the build directory  
