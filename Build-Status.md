@@ -13,7 +13,8 @@
 * LAN works: yes
 * uivm appears: yes (nm-applet drop down seem unable to find its icons)
 
-###daisy branch
+###daisy branch  
+Last commit tested: 08c084c74572e84ba47c94ec15ccc70802108770  
 * xenclient-initramfs-image: build succeeds
 * xenclient-stubdomain-initramfs-image: build succeeds
 * xenclient-dom0-image: build succeeds
