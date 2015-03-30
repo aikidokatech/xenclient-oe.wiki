@@ -6,7 +6,7 @@ Make sure to also check out the build notes.
 2) Checkout the modern-oe branch before doing any other setup.  If going to try the "daisy" branch of xenclient-oe, checkout the "daisy" branch of openxt.
 
     git checkout modern-oe  
-3) Copy example-config to .config  
+3) Copy example-config to .config and edit as needed (add certs)  
 
     cp example-config .config  
 4) Run the oe setup step  
