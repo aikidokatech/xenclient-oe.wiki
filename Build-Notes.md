@@ -7,5 +7,5 @@
 ##Branches  
 
 * daisy-wip2: This was the initial start of the work.  Recipes are held back to the original versions when possible.  
-* daisy: Based on daisy-wip2, this branch is for moving all recipes to follow the upstream OE daisy release.  Most all work is here now.  
+* daisy: Based on daisy-wip2, this branch is for moving all recipes to follow the upstream OE daisy release.  Most all work is here now.  Includes the qemu 1.4 work.  
 * dizzy: Based on daisy-wip2, the branch is for moving all recipes to follow the upstream OE dizzy release.  A lot of work needs to be done due to build system changes in dizzy.  When an issue is resolved it will be pushed to daisy-wip2 and daisy will be rebased.  This needs to be rebased on the daisy branch instead.
