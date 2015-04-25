@@ -30,11 +30,11 @@
 
 ###dizzy branch
 * xenclient-initramfs-image: build succeeds
-* xenclient-stubdomain-initramfs-image: build succeeds
-* xenclient-dom0-image: work in progress
+* xenclient-stubdomain-initramfs-image: dialog needs patches ported
+* xenclient-dom0-image: dialog needs patches ported (at least)
 * xenclient-sysroot-image: not yet tested
 * xenclient-ndvm-image: not yet tested
-* xenclient-uivm-image: not yet tested
+* xenclient-uivm-image: build succeeds
 * xenclient-installer-image: not yet tested
 * xenclient-installer-part2-image: not yet tested
 * ISO builds: not yet tested
