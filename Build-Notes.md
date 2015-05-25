@@ -3,6 +3,7 @@
 * Please use binutils >= 2.24.  Otherwise the ghc libraries will generate assembler errors. (Error: expecting string instruction after `rep')
 * There are still plenty of SELinux permissions/label issues.  You will need to run the images in permissive mode.  
 * ~~GHC will fail to build with 4.9.2 (sid).  Might be the entire 4.9.x line. "error: frame pointer required, but reserved"~~ Fixed via patch    
+* If building dizzy you must install ntp on the build host.  Otherwise ntp will fail during a chown operation.
 
 ##Branches  
 
