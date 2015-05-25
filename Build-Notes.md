@@ -4,6 +4,7 @@
 * There are still plenty of SELinux permissions/label issues.  You will need to run the images in permissive mode.  
 * ~~GHC will fail to build with 4.9.2 (sid).  Might be the entire 4.9.x line. "error: frame pointer required, but reserved"~~ Fixed via patch    
 * If building dizzy you must install ntp on the build host.  Otherwise ntp will fail during a chown operation.
+* If upstream OpenXT updates the version of XEN you must update your build/conf/local.conf manually.
 
 ##Branches  
 
