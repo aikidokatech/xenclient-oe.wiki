@@ -9,3 +9,4 @@ What is still needed:
 * Porting of the branding and prevent editing patches
 * Further cleaning of the install-bootloader script (a lot more can probably be removed)
 * I currently install to /dev/sda, but I believe this is something we should probably be detecting first.
+* When I originally tried the Grub2 2.00 recipe I was using ported versions of our patches and it failed to handle the blocklist installation.  It is possible it may have succeeded if I did not port our patches and needs to be tested one more time.
