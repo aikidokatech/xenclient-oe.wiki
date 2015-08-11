@@ -1,7 +1,8 @@
 The grub2 git build from upstream seems to be able to handle all our grub work without any of our patches.  So far I have only tested this with new installs and not with upgrades.  Moving to grub2 also required a tweak to tboot's xenclient policy patch.  It appeared to change when move_modules was run (loader.c) with no explanation as to why.  For now I have removed that portion of the loader.c changes.  To test grub2 do the following:  
-1 Clone https://github.com/aikidokatech/xenclient-oe and check out the grub2 branch.  (copying just the recipe from this branch into an existing xenclient-oe repo will not be enough)
-2 Set the preferred version for Grub in your build/local.conf (see https://github.com/aikidokatech/openxt/commit/7731e270813bcb49627b93fa4f34a776196c9b80 as reference)
-3 Change the ext3 sizing in build/local.conf (see https://github.com/aikidokatech/openxt/commit/90db8e429c465936202fccfa62c09a073ba0f392 as reference)
+  
+1. Clone https://github.com/aikidokatech/xenclient-oe and check out the grub2 branch.  (copying just the recipe from this branch into an existing xenclient-oe repo will not be enough)  
+2. Set the preferred version for Grub in your build/local.conf (see https://github.com/aikidokatech/openxt/commit/7731e270813bcb49627b93fa4f34a776196c9b80 as reference)  
+3. Change the ext3 sizing in build/local.conf (see https://github.com/aikidokatech/openxt/commit/90db8e429c465936202fccfa62c09a073ba0f392 as reference)  
   
 What is still needed:  
 * People to test new installs and upgrades
