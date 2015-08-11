@@ -8,3 +8,4 @@ What is still needed:
 * People to test new installs and upgrades
 * Porting of the branding and prevent editing patches
 * Further cleaning of the install-bootloader script (a lot more can probably be removed)
+* I currently install to /dev/sda, but I believe this is something we should probably be detecting first.
