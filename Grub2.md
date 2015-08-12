@@ -5,6 +5,7 @@ The grub2 git build from upstream seems to be able to handle all our grub work w
 3. Change the ext3 sizing in build/conf/local.conf (see https://github.com/aikidokatech/openxt/commit/90db8e429c465936202fccfa62c09a073ba0f392 as reference)  
   
 What is still needed:  
+* Rebase on kernel 3.18.  Currently have done so locally and testing the build process.
 * People to test new installs and upgrades
 * Porting of the branding and prevent editing patches
 * Further cleaning of the install-bootloader script (a lot more can probably be removed)
