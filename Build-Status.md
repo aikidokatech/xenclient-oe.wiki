@@ -8,7 +8,7 @@
 * no longer maintained  
 
 ###dizzy branch  
-* builds and installs  
+* builds (bitbake 1.26) and installs  
 * needs SELinux tweaked  
 
 ###jethro branch  
