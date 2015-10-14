@@ -1,5 +1,7 @@
 ###jethro branch  
 * in development  
+* bitbake 1.28
+* xenclient-initramfs-image builds
 
 ###fido branch  
 * builds (bitbake 1.26) and installs  
