@@ -4,7 +4,8 @@
 * xenclient-initramfs-image builds
 
 ###fido branch  
-* builds (bitbake 1.26) and installs  
+* builds and installs 
+* bitbake 1.26 (bitbake 1.28 will throw errors) 
 * needs SELinux tweaked  
 
 ###dizzy branch  
