@@ -4,6 +4,7 @@ The build system for the currently maintained branches is as follows:
 * Debian SID 32-bit systemd container  
 * GCC 4.9.2  
 * binutils 2.25  
+* build host/container requires ntp to be installed (prevents "chown: invalid user: `ntp:ntp'")  
   
 ###jethro branch  
 * in development  
