@@ -12,7 +12,7 @@ Make sure to also check out the build notes.
 4) Run the oe setup step  
 
     ./do_build.sh -s setupoe  
-5) Patch gcc-cross-init to avoid a potential patching failure.  (Race condition?)  
+5) Patch gcc-cross-init to avoid a potential patching failure.  (Race condition for daisy/dizzy?)  
 
     DISTRO="openxt" MACHINE="xenclient-dom0" ./bb -c patch gcc-cross-initial  
 6) Go back to the openxt directory.  
