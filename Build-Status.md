@@ -7,9 +7,9 @@ The build system for the currently maintained branches is as follows:
 * build host/container requires ntp to be installed (prevents "chown: invalid user: `ntp:ntp'")  
   
 ###jethro branch  
-* in development  
-* bitbake 1.28
-* xenclient-initramfs-image builds
+* builds and installs  
+* bitbake 1.28  
+* needs SELinux tweaked  
 
 ###fido branch  
 * builds and installs 
