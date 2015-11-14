@@ -10,6 +10,7 @@ The build system for the currently maintained branches is as follows:
 * builds and installs  
 * bitbake 1.28  
 * needs SELinux tweaked  
+* using upstream pseudo so the ntp issue may not exist anymore  
 
 ###fido branch  
 * builds and installs 
