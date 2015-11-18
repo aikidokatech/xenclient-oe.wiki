@@ -16,6 +16,7 @@ The build system for the currently maintained branches is as follows:
 * builds and installs 
 * bitbake 1.26 (bitbake 1.28 will throw errors) 
 * needs SELinux tweaked  
+* can't seem to go upstream with pseudo as refpolicy-mcs will fail during setfiles  
 
 ###dizzy branch  
 * no longer maintained  
