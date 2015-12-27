@@ -42,24 +42,27 @@ These instructions will give you a container capable of building the jethro base
 10) Set the default shell to bash. (Answer no to letting dash be the shell)  
 
     dpkg-reconfigure dash  
-11) Skip to step 12 if not sharing any directories from outside the container or if you bound them already in step 3.  If you intend to bind the directories within the build user's home directory, you need to wait until it was created in step 7 to bind.  The directory will be bound to the exact same path.  Exit the container and restart it, binding any existing directories to use within the container, i.e. OE download cache.  Hit CTRL-[ three times to exit container and then restart it, binding the directories.
+11) If /etc/mtab does not exist, create it.  Rootfs steps will fail if it is missing.  
+
+    ln -s /proc/mounts /etc/mtab  
+12) Skip to step 12 if not sharing any directories from outside the container or if you bound them already in step 3.  If you intend to bind the directories within the build user's home directory, you need to wait until it was created in step 7 to bind.  The directory will be bound to the exact same path.  Exit the container and restart it, binding any existing directories to use within the container, i.e. OE download cache.  Hit CTRL-[ three times to exit container and then restart it, binding the directories.
 
     sudo systemd-nspawn --bind=/<path-to-oe-download-cache> --personality=x86 -D ./jessie-i386-01/  
-12) Become the build user.  
+13) Become the build user.  
 
     su build  
     cd ~  
-13) Clone the OpenXT repo.  
+14) Clone the OpenXT repo.  
 
     git clone https://github.com/OpenXT/openxt.git  
-14) Create your .config file. Change any settings needed now.   
+15) Create your .config file. Change any settings needed now.   
 
     cp example-config .config  
-15) Generate your signing certs per [https://github.com/OpenXT/openxt/wiki/Building-OpenEmbedded](https://github.com/OpenXT/openxt/wiki/Building-OpenEmbedded).  Remember, you can use the bind parameter for systemd-nspawn to reuse an existing set of certs that are outside the container.  Make sure to add the certificate locations to .config.  
-16) Run the setupoe step.  
+16) Generate your signing certs per [https://github.com/OpenXT/openxt/wiki/Building-OpenEmbedded](https://github.com/OpenXT/openxt/wiki/Building-OpenEmbedded).  Remember, you can use the bind parameter for systemd-nspawn to reuse an existing set of certs that are outside the container.  Make sure to add the certificate locations to .config.  
+17) Run the setupoe step.  
 
     do_build.sh -s setupoe  
-16) If you are sharing an OE download cache directory, make sure to set it in build/conf/local.conf.  While you will see the DL_DIR variable early in the file commented out, it is actually set further down in section 3.  Change it there or it will be overridden.  
+18) If you are sharing an OE download cache directory, make sure to set it in build/conf/local.conf.  While you will see the DL_DIR variable early in the file commented out, it is actually set further down in section 3.  Change it there or it will be overridden.  
 
     DL_DIR = "/<path-to-OE-download-cache>"  
   
