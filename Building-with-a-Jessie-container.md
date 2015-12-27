@@ -9,9 +9,8 @@ These instructions will give you a container capable of building the jethro base
 3) Start the container.  
 
     sudo systemd-nspawn --personality=x86 -D ./jessie-i386-01/  
-4) Update the container.  
+4) Update apt.  
 
     apt-get update  
-    apt-get upgrade  
 5) Install OE dependencies.  
 
