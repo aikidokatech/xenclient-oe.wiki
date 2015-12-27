@@ -52,7 +52,7 @@ To build or clean individual recipes you can use the bb wrapper script.  An exam
     cd build  
     DISTRO="openxt-main" MACHINE="<machine type>" ./bb -c cleansstate <recipe-name>  
 
-If you build a recipe, such as dom0, in this way, you will need to also go run the copy step of the do_build.sh script before rerunning the ship step (generates iso).  
+If you build a recipe, such as dom0, in this way, you will need to also go run the copy step of the do_build.sh script before rerunning the ship step (generates iso).  Look at the do_build.sh script to see which steps also have a copy step.  
 
     DISTRO="openxt-main" MACHINE="xenclient-dom0" ./bb -c cleansstate xenclient-dom0-image  
     cd ..  
