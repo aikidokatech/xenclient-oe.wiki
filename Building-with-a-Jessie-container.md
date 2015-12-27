@@ -28,9 +28,40 @@ These instructions will give you a container capable of building the jethro base
 9) Become the build user.  
 
     su build  
-10)  Clone the OpenXT repo.  
+10) Clone the OpenXT repo.  
 
     git clone https://github.com/OpenXT/openxt.git  
-11) 
+11) Create your .config file. Change any settings needed now.   
+
+    cp example-config .config  
+12) Generate your signing certs per [https://github.com/OpenXT/openxt/wiki/Building-OpenEmbedded](https://github.com/OpenXT/openxt/wiki/Building-OpenEmbedded).  Remember, you can use the bind parameter for systemd-nspawn to reuse an existing set of certs that are outside the container.  Make sure to add the certificate locations to .config.  
+13) Run the setupoe step.  
+
+    do_build.sh -s setupoe  
+14) If you are sharing an OE download cache directory, make sure to set it in build/conf/local.conf.  While you will see the DL_DIR variable early in the file commented out, it is actually set further down in section 3.  Change it there or it will be overridden.  
+
+    DL_DIR = "/<path-to-OE-download-cache>"  
+  
+  
+When running do_build.sh, either change the list of steps at the beginning of the script to what you need or specify them manually via -s.  An example is below.  
+
+    ./do_build.sh -s initramfs,stubinitramfs,dom0  
+  
+To build or clean individual recipes you can use the bb wrapper script.  An example is below.  
+
+    cd build  
+    DISTRO="openxt-main" MACHINE="<machine type>" ./bb -c cleansstate <recipe-name>  
+
+If you build a recipe, such as dom0, in this way, you will need to also go run the copy step of the do_build.sh script before rerunning the ship step (generates iso).  
+
+    DISTRO="openxt-main" MACHINE="xenclient-dom0" ./bb -c cleansstate xenclient-dom0-image  
+    cd ..  
+    ./do_build.sh -s dom0cp,ship  
+
+
+
+
+
+    
     
 
