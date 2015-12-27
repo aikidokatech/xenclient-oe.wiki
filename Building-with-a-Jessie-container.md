@@ -20,10 +20,11 @@ These instructions will give you a container capable of building the jethro base
     apt-get install vim sed wget cvs subversion coreutils texi2html docbook-utils python-pysqlite2 help2man desktop-file-utils cpio sudo rpm curl guilt iasl quilt bin86 bcc liburi-perl genisoimage policycoreutils  
 7) The version of GHC in Jessie is not capable of building the GHC 6.12.1 we use for OpenXT.  Therefore we need to install the last version of GHC 6 (6.12.3) into the container.  GHC uses GHC to compile GHC!  Download the three prerequisite packages for GHC 6.12.3 and install them.  
 * [https://packages.debian.org/eo/squeeze/i386/libgmpxx4ldbl/download](https://packages.debian.org/eo/squeeze/i386/libgmpxx4ldbl/download)  
-* [https://packages.debian.org/eo/squeeze/i386/libgmp3c2/download](https://packages.debian.org/eo/squeeze/i386/libgmp3c2/download)
+* [https://packages.debian.org/eo/squeeze/i386/libgmp3c2/download](https://packages.debian.org/eo/squeeze/i386/libgmp3c2/download)  
 * [https://packages.debian.org/eo/squeeze/i386/libgmp3-dev/download](https://packages.debian.org/eo/squeeze/i386/libgmp3-dev/download)  
 
     dpkg -i libgmpxx4ldbl_4.3.2+dfsg-1_i386.deb libgmp3c2_4.3.2+dfsg-1_i386.deb libgmp3-dev_4.3.2+dfsg-1_i386.deb  
+
 8) Download and install GHC 6.12.3.  
 
     cd /tmp  
@@ -32,6 +33,7 @@ These instructions will give you a container capable of building the jethro base
     cd ghc-6.12.3  
     ./configure --prefix=/usr  
     sudo make install  
+
 9) Create a build user.  
 
     adduser build  
