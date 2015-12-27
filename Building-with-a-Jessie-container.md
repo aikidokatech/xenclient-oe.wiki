@@ -24,7 +24,8 @@ These instructions will give you a container capable of building the jethro base
 * [https://packages.debian.org/eo/squeeze/i386/libgmp3c2/download](https://packages.debian.org/eo/squeeze/i386/libgmp3c2/download)  
 
 * [https://packages.debian.org/eo/squeeze/i386/libgmp3-dev/download](https://packages.debian.org/eo/squeeze/i386/libgmp3-dev/download)  
-  
+
+
     dpkg -i libgmpxx4ldbl_4.3.2+dfsg-1_i386.deb libgmp3c2_4.3.2+dfsg-1_i386.deb libgmp3-dev_4.3.2+dfsg-1_i386.deb  
 
 8) Download and install GHC 6.12.3.  
