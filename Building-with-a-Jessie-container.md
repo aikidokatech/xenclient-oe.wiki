@@ -17,7 +17,7 @@ These instructions will give you a container capable of building the jethro base
     apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat libsdl1.2-dev xterm  
 6) Install additional OpenXT dependencies.  
 
-    apt-get install vim sed wget cvs subversion coreutils texi2html docbook-utils python-pysqlite2 help2man desktop-file-utils cpio sudo rpm curl guilt iasl quilt bin86 bcc liburi-perl genisoimage policycoreutils  
+    apt-get install vim sed wget cvs subversion coreutils texi2html docbook-utils python-pysqlite2 help2man desktop-file-utils cpio sudo rpm curl guilt iasl quilt bin86 bcc liburi-perl genisoimage policycoreutils libncurses5-dev  
 7) The version of GHC in Jessie is not capable of building the GHC 6.12.1 we use for OpenXT.  Therefore we need to install the last version of GHC 6 (6.12.3) into the container.  GHC uses GHC to compile GHC!  Download the three prerequisite packages for GHC 6.12.3 and install them.  
 * [https://packages.debian.org/eo/squeeze/i386/libgmpxx4ldbl/download](https://packages.debian.org/eo/squeeze/i386/libgmpxx4ldbl/download)
 * [https://packages.debian.org/eo/squeeze/i386/libgmp3c2/download](https://packages.debian.org/eo/squeeze/i386/libgmp3c2/download)
