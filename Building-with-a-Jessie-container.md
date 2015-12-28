@@ -34,7 +34,7 @@ These instructions will give you a container capable of building the jethro base
     tar jxf ghc-6.12.3-i386-unknown-linux-n.tar.bz2  
     cd ghc-6.12.3  
     ./configure --prefix=/usr  
-    sudo make install  
+    make install  
 
 9) Create a build user.  
 
