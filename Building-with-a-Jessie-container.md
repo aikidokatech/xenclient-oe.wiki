@@ -55,6 +55,7 @@ These instructions will give you a container capable of building the jethro base
 14) Clone the OpenXT repo.  
 
     git clone https://github.com/OpenXT/openxt.git  
+    cd openxt  
 15) Create your .config file. Change any settings needed now.   
 
     cp example-config .config  
