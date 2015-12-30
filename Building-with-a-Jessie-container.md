@@ -63,7 +63,7 @@ These instructions will give you a container capable of building the jethro base
 17) Run the setupoe step.  
 
     do_build.sh -s setupoe  
-18) If you are sharing an OE download cache directory, make sure to set it in build/conf/local.conf.  While you will see the DL_DIR variable early in the file commented out, it is actually set further down in section 3.  Change it there or it will be overridden.  
+18) If you are sharing an OE download cache directory, make sure to set it in build/conf/local.conf.  
 
     DL_DIR = "/<path-to-OE-download-cache>"  
   
